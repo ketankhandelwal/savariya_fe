@@ -1,0 +1,32 @@
+.policy-section {
+  padding: 0 20px 40px;
+  background: var(--bg-primary);
+}
+
+.policy-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.policy-list {
+  margin: 0 0 12px;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.policy-list li {
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.policy-note {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+  border-top: 1px solid var(--border);
+  padding-top: 10px;
+}

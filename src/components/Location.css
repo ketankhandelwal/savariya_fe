@@ -1,0 +1,101 @@
+.location-section {
+  padding: 16px 0 32px;
+  background: var(--bg-primary);
+  border-top: none;
+}
+
+.location-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.location-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.location-section .section-title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin: 0 0 6px;
+}
+
+.location-address {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  line-height: 1.5;
+  margin: 0;
+  max-width: 700px;
+}
+
+.view-on-map-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 8px 16px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  transition: all 0.2s;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.view-on-map-btn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.map-container {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.map-container iframe {
+  display: block;
+  filter: invert(0);
+}
+
+[data-theme='dark'] .map-container iframe {
+  filter: invert(0.92) hue-rotate(180deg);
+}
+
+.how-to-reach-btn {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #111;
+  border: none;
+  border-radius: 22px;
+  padding: 8px 16px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
+  transition: transform 0.15s;
+  z-index: 5;
+}
+
+.how-to-reach-btn:hover { transform: translateY(-1px); }
+
+@media (max-width: 600px) {
+  .location-inner { padding: 0 16px; }
+  .location-header { flex-direction: column; }
+  .location-section .section-title { font-size: 1.35rem; }
+}

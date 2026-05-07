@@ -1,0 +1,63 @@
+.knowbefore-section {
+  padding: 16px 0 28px;
+  background: var(--bg-primary);
+}
+
+.knowbefore-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.knowbefore-section .section-title {
+  margin-bottom: 22px;
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+
+.know-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px 40px;
+}
+
+.know-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.know-icon {
+  font-size: 1.4rem;
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  margin-top: 2px;
+}
+
+.know-label {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin: 0 0 4px;
+  letter-spacing: 0.2px;
+}
+
+.know-value {
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .knowbefore-inner { padding: 0 16px; }
+  .know-grid { grid-template-columns: 1fr; gap: 16px; }
+}

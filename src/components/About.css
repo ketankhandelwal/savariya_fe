@@ -1,0 +1,48 @@
+.about-section {
+  padding: 36px 0 28px;
+  background: var(--bg-primary);
+}
+
+.about-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.section-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin: 0 0 16px;
+}
+
+.about-text {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.75;
+  margin: 0 0 12px;
+}
+
+.about-text-more { animation: fadeIn 0.3s ease; }
+
+.view-more-btn {
+  background: none;
+  border: none;
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+  padding: 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  margin-top: 8px;
+}
+
+.view-more-btn:hover { color: var(--primary-dark); }
+
+@media (max-width: 560px) {
+  .about-inner { padding: 0 16px; }
+  .section-title { font-size: 1.35rem; }
+}

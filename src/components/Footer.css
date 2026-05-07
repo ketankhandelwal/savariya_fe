@@ -1,0 +1,328 @@
+.footer {
+  background: #0a0a0a;
+  color: #fff;
+  overflow: hidden;
+}
+
+[data-theme='light'] .footer {
+  background: #1a1a1a;
+}
+
+/* ── Hero with watermark ── */
+.footer-hero {
+  position: relative;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 0 20px;
+}
+
+.footer-bg-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8%;
+  pointer-events: none;
+  user-select: none;
+}
+
+.footer-bg-text span {
+  font-size: 13rem;
+  font-weight: 900;
+  color: rgba(255,255,255,0.04);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  letter-spacing: -6px;
+  line-height: 1;
+}
+
+.footer-tagline {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  font-family: 'Caveat', cursive;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 0.95;
+  gap: 0;
+}
+
+.tagline-stay {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.tagline-with {
+  font-size: 3rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.heart-icon {
+  font-size: 2.4rem;
+  color: #E05A4A;
+  transform: translateY(2px);
+}
+
+/* ── Newsletter row ── */
+.footer-newsletter-row {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 18px 32px;
+  background: #1a1a1a;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+  margin-left: 32px;
+  margin-right: 32px;
+  width: auto;
+}
+
+.newsletter-left {
+  flex: 1;
+  min-width: 240px;
+}
+
+.newsletter-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 4px;
+}
+
+.newsletter-sub {
+  font-size: 0.78rem;
+  color: #888;
+  margin: 0;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 8px;
+  flex: 1;
+  min-width: 280px;
+  max-width: 460px;
+}
+
+.newsletter-form input {
+  flex: 1;
+  background: #0a0a0a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 11px 14px;
+  color: #fff;
+  font-size: 0.85rem;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.newsletter-form input:focus { border-color: #E05A4A; }
+.newsletter-form input::placeholder { color: #666; }
+
+.newsletter-form button {
+  background: #E05A4A;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0 22px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.newsletter-form button:hover { background: #c94a3a; }
+
+/* ── Main grid ── */
+.footer-grid {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 8px 32px 32px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px;
+}
+
+.footer-app h4 {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: #fff;
+  margin: 0 0 14px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.footer-app-perks {
+  list-style: none;
+  margin: 0 0 18px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-app-perks li {
+  font-size: 0.83rem;
+  color: #aaa;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  line-height: 1.4;
+}
+
+.perk-dot {
+  color: #E05A4A;
+  font-size: 0.7rem;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.app-badges {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.qr-placeholder {
+  width: 90px;
+  height: 90px;
+  background: #fff;
+  border-radius: 8px;
+  padding: 6px;
+  flex-shrink: 0;
+}
+
+.qr-grid {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  grid-template-rows: repeat(7, 1fr);
+  gap: 1px;
+  background: #fff;
+}
+
+.qr-grid span {
+  display: block;
+}
+
+.store-badges {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.store-badge {
+  display: flex;
+  flex-direction: column;
+  background: #000;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 8px 14px;
+  text-decoration: none;
+  color: #fff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  transition: border-color 0.2s;
+  min-width: 130px;
+}
+
+.store-badge:hover { border-color: #E05A4A; }
+
+.store-sub {
+  font-size: 0.62rem;
+  color: #aaa;
+  font-weight: 500;
+}
+
+.store-name {
+  font-size: 0.92rem;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+/* Link columns */
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-col h4 {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: #fff;
+  margin: 0 0 4px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.footer-col a {
+  color: #888;
+  text-decoration: none;
+  font-size: 0.86rem;
+  font-weight: 500;
+  transition: color 0.2s;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.footer-col a:hover { color: #E05A4A; }
+
+/* Bottom bar */
+.footer-bottom {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 18px 32px;
+  border-top: 1px solid #222;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 0.78rem;
+  color: #666;
+}
+
+.footer-bottom-links {
+  display: flex;
+  gap: 18px;
+}
+
+.footer-bottom-links a {
+  color: #666;
+  text-decoration: none;
+  font-size: 0.78rem;
+  transition: color 0.2s;
+}
+
+.footer-bottom-links a:hover { color: #E05A4A; }
+
+@media (max-width: 960px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 28px; }
+  .footer-bg-text span { font-size: 8rem; }
+  .tagline-stay, .tagline-with { font-size: 2.2rem; }
+  .footer-newsletter-row { flex-direction: column; align-items: stretch; padding: 18px; }
+}
+
+@media (max-width: 560px) {
+  .footer-newsletter-row { margin-left: 16px; margin-right: 16px; }
+  .footer-grid { grid-template-columns: 1fr; padding: 8px 16px 24px; }
+  .footer-bottom { padding: 18px 16px; flex-direction: column; align-items: flex-start; }
+  .newsletter-form { flex-direction: column; }
+  .footer-bg-text span { font-size: 5rem; }
+  .tagline-stay, .tagline-with { font-size: 1.7rem; }
+  .app-badges { flex-wrap: wrap; }
+}
